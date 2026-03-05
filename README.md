@@ -57,3 +57,61 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+---
+
+## Cara Instalasi
+
+1. Install PHP >= 8.1, Composer, Node.js, dan npm.
+2. Clone repository ini:
+	```bash
+	git clone <url-repo>
+	cd Website E-Commerce
+	```
+3. Install dependency PHP:
+	```bash
+	composer install
+	```
+4. Install dependency frontend:
+	```bash
+	npm install
+	```
+5. Copy file environment:
+	```bash
+	cp .env.example .env
+	```
+6. Generate application key:
+	```bash
+	php artisan key:generate
+	```
+7. Atur konfigurasi database di file `.env`.
+8. Jalankan migrasi dan seeder:
+	```bash
+	php artisan migrate --seed
+	```
+9. Build asset frontend:
+	```bash
+	npm run build
+	```
+
+## Cara Menjalankan Aplikasi
+
+Jalankan server lokal Laravel:
+```bash
+php artisan serve
+```
+
+Akses aplikasi di http://localhost:8000
+
+## Cara Menjalankan Testing
+
+Jalankan perintah berikut untuk menjalankan seluruh test:
+```bash
+php artisan test
+```
+atau
+```bash
+vendor\bin\pest
+```
+
+---
